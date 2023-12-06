@@ -11,3 +11,5 @@
 [Manual de operação e limpeza](https://github.com/NathanNaressi/API---4-Semestre/wiki/Manual-de-Limpeza-e-Opera%C3%A7%C3%A3o)
 
 [Equipamentos de Proteção Individual](https://github.com/NathanNaressi/Projeto-Integrador---Aernnova/wiki/EPI-(Equipamento-de-prote%C3%A7%C3%A3o-individual)-para-o-Aer%C3%B3grafo)
+
+[Teste Prático de Pintura](https://github.com/NathanNaressi/API---4-Semestre/wiki/Teste-pr%C3%A1tico-no-Corpo-de-Prova)
